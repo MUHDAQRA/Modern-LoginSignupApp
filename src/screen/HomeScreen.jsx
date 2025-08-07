@@ -10,6 +10,10 @@ const HomeScreen = () => {
     const handleLogin = () => {
         navigation.navigate("LOGIN")
     }
+
+    const handleSignup = () => {
+        navigation.navigate("SIGNUP")
+    }
   return (
     <View style={styles.container}>
       <Image source={require("../assets/logo.png")} style={styles.logo}/>
@@ -20,7 +24,7 @@ const HomeScreen = () => {
         <TouchableOpacity style={[styles.loginbuttonwrapper,{backgroundColor: colors.primary,}]} onPress={handleLogin}>
             <Text style={styles.loginbuttontext}>Login</Text>
         </TouchableOpacity>
-        <TouchableOpacity style={[styles.loginbuttonwrapper]}>
+        <TouchableOpacity style={[styles.loginbuttonwrapper]} onPress={handleSignup}>
             <Text style={styles.signupButtontext}>Sign-up</Text>
         </TouchableOpacity>
 

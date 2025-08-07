@@ -16,6 +16,10 @@ const LoginScreen = () => {
     const handleGoBack = () => {
         navigation.goBack()
     }
+    const handleSignup = () => {
+        navigation.navigate("SIGNUP")
+    }
+
 
 
   return (
@@ -55,7 +59,9 @@ const LoginScreen = () => {
         </TouchableOpacity>
         <View style={styles.footercontainer}>
            <Text style={styles.accounttext}>Don't have an account?</Text>
-           <Text style={styles.signuptext}>Sign Up</Text> 
+           <TouchableOpacity onPress={handleSignup}>
+            <Text style={styles.signuptext}>Sign Up</Text>
+            </TouchableOpacity> 
         </View>
       </View>
     </View>
